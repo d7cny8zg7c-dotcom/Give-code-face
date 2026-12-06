@@ -1,6 +1,9 @@
 VALERIE VICTORIA VANDERPUYE
+
 ICIS cohort D
+
 Grade checker
+
 Open the main.py and when it starts type a number between 0 and 100 when asked for the student's score and press enter to see the grade given. Pass or retake message, and points needed to get a 100. When you enter an out-of-range number like -20 or 110 to test the error message.
 
 https://grade-glow-score-checker.lovable.app/
